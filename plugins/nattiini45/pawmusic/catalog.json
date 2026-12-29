@@ -1,0 +1,13 @@
+{
+  "section": "media",
+  "en": {
+    "title": "PawMusic Studio",
+    "description": "A small DAW for local PawMusic songs inside MiniMax Code: live mixer, editable MIDI, version comparison and project exports, driven by a local PawMusic engine checkout.",
+    "credit": "[nattiini45](https://github.com/nattiini45)"
+  },
+  "zh-CN": {
+    "title": "PawMusic Studio",
+    "description": "在 MiniMax Code 里编辑本地 PawMusic 歌曲的小型 DAW：实时混音、可编辑 MIDI、版本对比与工程导出，需要本地的 PawMusic 引擎检出。",
+    "credit": "[nattiini45](https://github.com/nattiini45)"
+  }
+}
